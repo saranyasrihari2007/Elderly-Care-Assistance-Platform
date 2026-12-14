@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services | CareConnect</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/care-services.css') }}">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">CareConnect</a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="/">Home</a>
+        <a href="/caregivers">Caregivers</a>
+        <a href="/services" class="active" aria-current="page">Services</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="container">
+        <h1>Our Services</h1>
+        <p class="lead">
+          Simple, friendly support that helps people live comfortably at home
+          and gives families peace of mind.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>What CareConnect offers</h2>
+        <div class="grid grid-2">
+
+          <article class="card service">
+            <div class="icon" aria-hidden="true">1</div>
+            <h3>Daily Assistance</h3>
+            <p>Help with everyday tasks such as meals, getting around the home,
+              and personal routines.</p>
+          </article>
+
+          <article class="card service">
+            <div class="icon" aria-hidden="true">2</div>
+            <h3>Companionship</h3>
+            <p>Friendly company, conversation and shared activities so no one
+              feels alone.</p>
+          </article>
+
+          <article class="card service">
+            <div class="icon" aria-hidden="true">3</div>
+            <h3>Health Check-in Support</h3>
+            <p>Gentle reminders and regular check-ins on how a person is feeling,
+              shared with the family.</p>
+          </article>
+
+          <article class="card service">
+            <div class="icon" aria-hidden="true">4</div>
+            <h3>Care Coordination</h3>
+            <p>Help organising appointments, schedules and communication between
+              caregivers and family members.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <h2>How it works</h2>
+        <ol class="steps">
+          <li><strong>Tell us what you need.</strong> Share the daily support that would help.</li>
+          <li><strong>Find the right support.</strong> Look at the caregiver and service options.</li>
+          <li><strong>Stay connected.</strong> Families keep in touch and stay informed.</li>
+        </ol>
+        <p class="notice" role="note">
+          <strong>Demo note:</strong> This is a frontend demo. There is no real
+          booking, sign-in or emergency alert on this page.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container cta">
+        <h2>Meet the people who care</h2>
+        <p>Learn about the kind of caregivers who provide this support.</p>
+        <a class="btn" href="/caregivers">View Caregivers</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; CareConnect. Student demo project &mdash; frontend only.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
