@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareConnect - Appointments</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/dashboard.css') }}">
+</head>
+
+<body>
+
+<header class="navbar">
+    <div class="logo">CareConnect</div>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="/dashboard">Dashboard</a>
+        <a href="/appointments">Appointments</a>
+        <a href="/medicine-reminders">Medicine Reminders</a>
+        <a href="/emergency">Emergency</a>
+    </nav>
+</header>
+
+<main class="dashboard-container">
+
+    <section class="dashboard-welcome">
+        <div>
+            <p class="welcome-label">YOUR HEALTH MATTERS</p>
+            <h1>My Appointments</h1>
+            <p>Manage your healthcare visits easily and comfortably.</p>
+        </div>
+        <div class="welcome-emoji">📅</div>
+    </section>
+
+    <section class="dashboard-section">
+        <h2>Upcoming Appointments</h2>
+
+        <div class="appointment-list">
+
+            <div class="appointment-card">
+                <div class="appointment-date">
+                    <span>DEC</span>
+                    <strong>20</strong>
+                </div>
+
+                <div class="appointment-details">
+                    <h3>General Health Checkup</h3>
+                    <p>Doctor Consultation</p>
+                    <p>🕘 10:00 AM</p>
+                </div>
+
+                <span class="appointment-status">Scheduled</span>
+            </div>
+
+            <div class="appointment-card">
+                <div class="appointment-date">
+                    <span>DEC</span>
+                    <strong>23</strong>
+                </div>
+
+                <div class="appointment-details">
+                    <h3>Health Consultation</h3>
+                    <p>Routine Health Visit</p>
+                    <p>🕚 11:30 AM</p>
+                </div>
+
+                <span class="appointment-status">Scheduled</span>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="booking-section">
+        <h2>Request a New Appointment</h2>
+        <p>Fill in the details below to submit an appointment request.</p>
+
+        <form id="appointmentForm">
+
+            <div class="form-group">
+                <label for="patientName">Patient Name</label>
+                <input type="text" id="patientName" placeholder="Enter patient name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="appointmentDate">Preferred Date</label>
+                <input type="date" id="appointmentDate" required>
+            </div>
+
+            <div class="form-group">
+                <label for="appointmentTime">Preferred Time</label>
+                <input type="time" id="appointmentTime" required>
+            </div>
+
+            <div class="form-group">
+                <label for="purpose">Purpose of Appointment</label>
+                <select id="purpose" required>
+                    <option value="">Select purpose</option>
+                    <option>General Checkup</option>
+                    <option>Health Consultation</option>
+                    <option>Follow-up Visit</option>
+                    <option>Other</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="notes">Additional Notes</label>
+                <textarea id="notes" rows="4" placeholder="Enter any additional information"></textarea>
+            </div>
+
+            <button type="submit" class="primary-btn">
+                Submit Appointment Request
+            </button>
+
+        </form>
+
+        <p id="formMessage" role="status"></p>
+    </section>
+
+</main>
+
+<footer class="dashboard-footer">
+    <p>© 2026 CareConnect. All rights reserved.</p>
+</footer>
+
+<script>
+    document.getElementById("appointmentForm").addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        document.getElementById("formMessage").textContent =
+            "Your appointment request has been submitted for this demo.";
+
+        this.reset();
+    });
+</script>
+
+</body>
+</html>

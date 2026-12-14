@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareConnect - Dashboard</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/dashboard.css') }}">
+</head>
+
+<body>
+
+<header class="navbar">
+    <div class="logo">CareConnect</div>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="/dashboard">Dashboard</a>
+        <a href="/appointments">Appointments</a>
+        <a href="/medicine-reminders">Medicine Reminders</a>
+        <a href="/emergency">Emergency</a>
+    </nav>
+</header>
+
+<main class="dashboard-container">
+
+    <!-- Welcome Section -->
+    <section class="dashboard-welcome">
+        <div>
+            <p class="welcome-label">YOUR PERSONAL CARE SPACE</p>
+            <h1>Welcome to CareConnect!</h1>
+            <p>Your health, comfort and wellbeing matter to us.</p>
+        </div>
+
+        <div class="welcome-emoji">💚</div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="dashboard-section">
+        <h2>Your Care Services</h2>
+
+        <div class="dashboard-grid">
+
+            <div class="dashboard-card">
+                <div class="card-icon">📅</div>
+                <h3>Appointments</h3>
+                <p>View and manage your healthcare appointments.</p>
+                <a href="/appointments">Manage Appointments →</a>
+            </div>
+
+            <div class="dashboard-card">
+                <div class="card-icon">💊</div>
+                <h3>Medicine Reminders</h3>
+                <p>Keep track of your daily medicine schedule.</p>
+                <a href="/medicine-reminders">View Reminders →</a>
+            </div>
+
+            <div class="dashboard-card">
+                <div class="card-icon">🚨</div>
+                <h3>Emergency Support</h3>
+                <p>Find emergency assistance information.</p>
+                <a href="/emergency">Get Support →</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Care Message -->
+    <section class="dashboard-message">
+        <h2>We Care About You ❤️</h2>
+        <p>
+            CareConnect is here to make everyday healthcare easier,
+            safer and more comfortable.
+        </p>
+    </section>
+
+</main>
+
+<footer class="dashboard-footer">
+    <p>© 2026 CareConnect. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
