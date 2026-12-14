@@ -1,0 +1,146 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #e8f5f1, #d6e9f7);
+    min-height: 100vh;
+    color: #263746;
+}
+
+.auth-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+}
+
+.auth-card {
+    background: #ffffff;
+    width: 100%;
+    max-width: 450px;
+    padding: 40px;
+    border-radius: 18px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.10);
+}
+
+.logo {
+    display: block;
+    text-align: center;
+    color: #16836c;
+    font-size: 27px;
+    font-weight: 700;
+    text-decoration: none;
+    margin-bottom: 25px;
+}
+
+.auth-card h1 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 8px;
+    color: #243746;
+}
+
+.subtitle {
+    text-align: center;
+    color: #718096;
+    margin-bottom: 28px;
+    font-size: 14px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid #d5dee5;
+    border-radius: 9px;
+    outline: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.form-group input:focus {
+    border-color: #16836c;
+    box-shadow: 0 0 0 3px rgba(22, 131, 108, 0.12);
+}
+
+.auth-button {
+    width: 100%;
+    padding: 14px;
+    background: #16836c;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.auth-button:hover {
+    background: #106b58;
+    transform: translateY(-2px);
+}
+
+.switch-link {
+    text-align: center;
+    margin-top: 23px;
+    font-size: 14px;
+    color: #718096;
+}
+
+.switch-link a {
+    color: #16836c;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.switch-link a:hover {
+    text-decoration: underline;
+}
+
+.back-link {
+    display: block;
+    text-align: center;
+    margin-top: 22px;
+    color: #526575;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.back-link:hover {
+    color: #16836c;
+}
+
+.message {
+    text-align: center;
+    color: #16836c;
+    margin-top: 18px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+@media (max-width: 480px) {
+    .auth-card {
+        padding: 28px 22px;
+    }
+
+    .auth-card h1 {
+        font-size: 24px;
+    }
+}
