@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emergency Support Information - CareConnect</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/health-support.css') }}">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header class="site-header">
+        <a href="{{ url_for('home') }}" class="logo">CareConnect</a>
+        <nav class="site-nav" aria-label="Main navigation">
+            <a href="{{ url_for('home') }}">Home</a>
+            <a href="/medicine_reminders">Medicine Reminders</a>
+            <a href="/emergency" aria-current="page">Emergency Support</a>
+        </nav>
+    </header>
+
+    <main id="main-content" class="page-main">
+        <section class="emergency-banner" aria-labelledby="emergency-heading">
+            <h1 id="emergency-heading">Emergency Support Information</h1>
+            <p class="emergency-primary-message">
+                In an emergency, contact your local emergency services immediately.
+            </p>
+            <p class="emergency-subnote">
+                Dial your local emergency number right away. Emergency numbers vary by country and region.
+            </p>
+        </section>
+
+        <div class="emergency-grid">
+            <section class="card" aria-labelledby="steps-heading">
+                <h2 id="steps-heading">What to do in an emergency</h2>
+                <ol class="steps-list">
+                    <li>Stay calm and move to a safe place if you can.</li>
+                    <li>Contact local emergency services using your local emergency number.</li>
+                    <li>Contact your trusted caregiver.</li>
+                    <li>Share your location and what is happening.</li>
+                    <li>Follow the instructions the emergency operator gives.</li>
+                </ol>
+            </section>
+
+            <section class="card caregiver-box" aria-labelledby="caregiver-heading">
+                <h2 id="caregiver-heading">Trusted caregiver</h2>
+                <p>
+                    Write down or keep a personal note of your caregiver's contact details nearby so they are easy to read.
+                </p>
+                <div class="caregiver-fields">
+                    <p class="caregiver-line">
+                        Caregiver name: <span class="caregiver-blank">________________________</span>
+                    </p>
+                    <p class="caregiver-line">
+                        Caregiver phone: <span class="caregiver-blank">________________________</span>
+                    </p>
+                </div>
+            </section>
+        </div>
+
+        <section class="info-note" aria-label="Information-only notice">
+            <p>
+                This page is for information only. It does not call anyone or send any alert.
+            </p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>© 2026 CareConnect | Elderly Care Assistance Platform</p>
+    </footer>
+</body>
+</html>
